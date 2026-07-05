@@ -1,0 +1,297 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "email": "admin@agencyhub.com",
+      "password": "admin123",
+      "role": "admin",
+      "name": "System Admin"
+    },
+    {
+      "id": "client-1",
+      "email": "client@buyer.com",
+      "password": "client123",
+      "role": "client",
+      "name": "Maya Chen"
+    },
+    {
+      "id": "agency-1",
+      "email": "northstar-studio@agency.com",
+      "password": "northstar-studio123",
+      "role": "agency",
+      "name": "Northstar Studio Owner",
+      "agencyName": "Northstar Studio",
+      "description": "Fractional brand and product teams for growth-stage SaaS and professional services brands.",
+      "location": "London, UK",
+      "badge": "Top Rated",
+      "rating": 4.9,
+      "projects": 214,
+      "startingAt": "$8,500",
+      "status": "Approved"
+    },
+    {
+      "id": "agency-2",
+      "email": "signal-forge@agency.com",
+      "password": "signal-forge123",
+      "role": "agency",
+      "name": "Signal Forge Owner",
+      "agencyName": "Signal Forge",
+      "description": "Paid acquisition, lifecycle automation, and analytics programs tuned for B2B revenue.",
+      "location": "New York, US",
+      "badge": "Verified Agency",
+      "rating": 4.8,
+      "projects": 169,
+      "startingAt": "$6,000",
+      "status": "Approved"
+    },
+    {
+      "id": "agency-3",
+      "email": "axiom-works@agency.com",
+      "password": "axiom-works123",
+      "role": "agency",
+      "name": "Axiom Works Owner",
+      "agencyName": "Axiom Works",
+      "description": "Composable commerce, internal tooling, and high-performance Next.js delivery teams.",
+      "location": "Berlin, DE",
+      "badge": "Enterprise Ready",
+      "rating": 5,
+      "projects": 91,
+      "startingAt": "$12,000",
+      "status": "Approved"
+    },
+    {
+      "id": "agency-4",
+      "email": "atlas-ai-lab@agency.com",
+      "password": "atlas-ai-lab123",
+      "role": "agency",
+      "name": "Atlas AI Lab Owner",
+      "agencyName": "Atlas AI Lab",
+      "description": "Prompt ops, copilots, workflow agents, and private AI systems with governance built in.",
+      "location": "Toronto, CA",
+      "badge": "AI Specialist",
+      "rating": 4.9,
+      "projects": 73,
+      "startingAt": "$10,000",
+      "status": "Approved"
+    }
+  ],
+  "services": [
+    {
+      "id": "service-1",
+      "agencyId": "agency-2",
+      "agencyName": "Signal Forge",
+      "title": "Fractional growth squad",
+      "description": "Premium, highly optimized B2B package specializing in Fractional growth squad delivered by professional developers and designers.",
+      "price": "$4k - $15k",
+      "category": "Web Development",
+      "deliveryTime": "Monthly retainer",
+      "status": "Active"
+    },
+    {
+      "id": "service-2",
+      "agencyId": "agency-3",
+      "agencyName": "Axiom Works",
+      "title": "Enterprise landing system",
+      "description": "Premium, highly optimized B2B package specializing in Enterprise landing system delivered by professional developers and designers.",
+      "price": "$18k - $42k",
+      "category": "Web Development",
+      "deliveryTime": "6 - 10 weeks",
+      "status": "Active"
+    },
+    {
+      "id": "service-3",
+      "agencyId": "agency-4",
+      "agencyName": "Atlas AI Lab",
+      "title": "AI support copilots",
+      "description": "Premium, highly optimized B2B package specializing in AI support copilots delivered by professional developers and designers.",
+      "price": "$9k - $24k",
+      "category": "Web Development",
+      "deliveryTime": "Pilot + rollout",
+      "status": "Active"
+    }
+  ],
+  "orders": [
+    {
+      "id": "order-seed-1",
+      "serviceId": "service-1",
+      "serviceTitle": "Fractional growth squad",
+      "clientId": "client-1",
+      "clientName": "Maya Chen",
+      "agencyId": "agency-1",
+      "agencyName": "Northstar Studio",
+      "status": "Active",
+      "price": "$12,000",
+      "requirements": "We need a full growth strategy including paid media, lifecycle emails, and weekly reporting.",
+      "deliverables": [],
+      "milestones": [
+        {
+          "title": "Strategy kickoff and audit",
+          "status": "Done",
+          "dueDate": "2026-07-10"
+        },
+        {
+          "title": "Campaign launch (Phase 1)",
+          "status": "Pending",
+          "dueDate": "2026-07-25"
+        },
+        {
+          "title": "First reporting cycle",
+          "status": "Pending",
+          "dueDate": "2026-08-05"
+        }
+      ],
+      "createdAt": "2026-06-30T21:22:05.287Z",
+      "updatedAt": "2026-07-05T21:22:05.287Z"
+    },
+    {
+      "id": "order-seed-2",
+      "serviceId": "service-2",
+      "serviceTitle": "Enterprise landing system",
+      "clientId": "client-1",
+      "clientName": "Maya Chen",
+      "agencyId": "agency-1",
+      "agencyName": "Northstar Studio",
+      "status": "Completed",
+      "price": "$24,000",
+      "requirements": "Redesign our enterprise landing pages in Next.js with composable components.",
+      "deliverables": [
+        "figma-final.fig",
+        "nextjs-repo.zip"
+      ],
+      "milestones": [
+        {
+          "title": "Discovery & wireframes",
+          "status": "Done",
+          "dueDate": "2026-06-10"
+        },
+        {
+          "title": "Design system delivery",
+          "status": "Done",
+          "dueDate": "2026-06-20"
+        },
+        {
+          "title": "Development handoff",
+          "status": "Done",
+          "dueDate": "2026-07-01"
+        }
+      ],
+      "createdAt": "2026-06-05T21:22:05.287Z",
+      "updatedAt": "2026-07-05T21:22:05.287Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req-1",
+      "clientId": "client-1",
+      "clientName": "Maya Chen",
+      "title": "Custom E-Commerce Platform with AI Recommendations",
+      "description": "We need a fully custom Next.js e-commerce platform with AI-powered product recommendations, checkout flow, and admin dashboard.",
+      "budget": "$25,000 - $40,000",
+      "deadline": "2026-09-01",
+      "category": "Web Development",
+      "status": "Open",
+      "bids": [],
+      "createdAt": "2026-07-05T21:22:05.288Z"
+    },
+    {
+      "id": "req-2",
+      "clientId": "client-1",
+      "clientName": "Maya Chen",
+      "title": "Brand Identity Redesign for SaaS Startup",
+      "description": "Complete rebrand for a B2B SaaS startup: logo, color system, typography, brand guidelines, and pitch deck template.",
+      "budget": "$8,000 - $15,000",
+      "deadline": "2026-08-15",
+      "category": "Brand Strategy",
+      "status": "Open",
+      "bids": [],
+      "createdAt": "2026-07-05T21:22:05.288Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review-1",
+      "orderId": "order-seed-1",
+      "clientId": "client-1",
+      "clientName": "Maya Chen",
+      "agencyId": "agency-1",
+      "agencyName": "Northstar Studio",
+      "rating": 5,
+      "comment": "Exceptional work and communication throughout the project. Delivered exactly what we needed, ahead of schedule.",
+      "createdAt": "2026-07-05T21:22:05.288Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Brand Strategy",
+      "slug": "brand-strategy",
+      "description": "Identity, messaging, and brand positioning.",
+      "icon": "🎨",
+      "serviceCount": 42,
+      "active": true
+    },
+    {
+      "id": "cat-2",
+      "name": "Performance Marketing",
+      "slug": "performance-marketing",
+      "description": "Paid acquisition, lifecycle, and analytics programs.",
+      "icon": "📈",
+      "serviceCount": 67,
+      "active": true
+    },
+    {
+      "id": "cat-3",
+      "name": "Product Design",
+      "slug": "product-design",
+      "description": "UX research, wireframing, and UI design systems.",
+      "icon": "✏️",
+      "serviceCount": 55,
+      "active": true
+    },
+    {
+      "id": "cat-4",
+      "name": "Web Development",
+      "slug": "web-development",
+      "description": "Composable commerce and high-performance web apps.",
+      "icon": "💻",
+      "serviceCount": 89,
+      "active": true
+    },
+    {
+      "id": "cat-5",
+      "name": "Mobile Apps",
+      "slug": "mobile-apps",
+      "description": "iOS, Android, and cross-platform development.",
+      "icon": "📱",
+      "serviceCount": 34,
+      "active": true
+    },
+    {
+      "id": "cat-6",
+      "name": "AI Automation",
+      "slug": "ai-automation",
+      "description": "Copilots, prompt ops, and workflow automation.",
+      "icon": "🤖",
+      "serviceCount": 28,
+      "active": true
+    },
+    {
+      "id": "cat-7",
+      "name": "SEO & Content",
+      "slug": "seo-content",
+      "description": "Technical SEO, content strategy, and copywriting.",
+      "icon": "🔍",
+      "serviceCount": 51,
+      "active": true
+    },
+    {
+      "id": "cat-8",
+      "name": "Security & Compliance",
+      "slug": "security-compliance",
+      "description": "Pen testing, audits, and regulatory compliance.",
+      "icon": "🔒",
+      "serviceCount": 19,
+      "active": true
+    }
+  ]
+}

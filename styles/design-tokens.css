@@ -1,0 +1,110 @@
+/* styles/design-tokens.css — Blue · Green · White Palette */
+:root {
+  /* ── Blue scale ──────────────────────────────────────── */
+  --blue-50:  239 246 255;
+  --blue-100: 219 234 254;
+  --blue-200: 191 219 254;
+  --blue-300: 147 197 253;
+  --blue-400: 96  165 250;
+  --blue-500: 59  130 246;  /* Electric Blue  */
+  --blue-600: 37  99  235;  /* Royal Blue     */
+  --blue-700: 29  78  216;
+  --blue-800: 30  64  175;  /* Deep Royal     */
+  --blue-900: 30  58  138;
+
+  /* ── Green scale ─────────────────────────────────────── */
+  --green-50:  240 253 244;
+  --green-100: 220 252 231;
+  --green-200: 187 247 208;
+  --green-300: 134 239 172;
+  --green-400: 74  222 128;
+  --green-500: 34  197 94;   /* Vivid Green    */
+  --green-600: 22  163 74;   /* Emerald        */
+  --green-700: 21  128 61;
+  --green-800: 22  101 52;
+  --green-900: 20  83  45;
+
+  /* ── Navy (foreground) ───────────────────────────────── */
+  --navy-900: 10  22  40;   /* Deepest navy   */
+  --navy-800: 15  30  55;
+  --navy-700: 20  40  75;
+
+  /* ── Light mode surfaces ─────────────────────────────── */
+  --background-light: 248 250 255;   /* Cool white with blue tint */
+  --foreground-light: 10  22  40;    /* Deep navy                 */
+  --background-dark:  6   11  22;    /* Near black navy           */
+  --foreground-dark:  240 246 255;   /* Ice white                 */
+}
+
+/* Dark mode overrides */
+.dark {
+  --background: var(--background-dark);
+  --foreground: var(--foreground-dark);
+}
+
+/* Light mode defaults */
+:not(.dark) {
+  --background: var(--background-light);
+  --foreground: var(--foreground-light);
+}
+
+/* ── Glassmorphism card ───────────────────────────────── */
+.glass-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px) saturate(180%);
+  border-radius: var(--radius, 1rem);
+  border: 1px solid rgba(59, 130, 246, 0.15);
+  box-shadow: 0 4px 24px rgba(30, 64, 175, 0.07);
+}
+
+.dark .glass-card {
+  background: rgba(10, 20, 40, 0.85);
+  border-color: rgba(59, 130, 246, 0.18);
+}
+
+/* ── Gradient background for body ────────────────────── */
+body {
+  background:
+    radial-gradient(ellipse at top left,    rgba(59, 130, 246, 0.10) 0%, transparent 40%),
+    radial-gradient(ellipse at top right,   rgba(34, 197, 94,  0.07) 0%, transparent 35%),
+    radial-gradient(ellipse at bottom,      rgba(37, 99,  235, 0.05) 0%, transparent 40%),
+    rgb(var(--background));
+}
+
+.dark body, body.dark {
+  background:
+    radial-gradient(ellipse at top left,    rgba(37, 99,  235, 0.12) 0%, transparent 40%),
+    radial-gradient(ellipse at top right,   rgba(34, 197, 94,  0.08) 0%, transparent 35%),
+    radial-gradient(ellipse at bottom,      rgba(30, 64,  175, 0.10) 0%, transparent 40%),
+    rgb(var(--background));
+}
+
+/* ── Micro-animations ────────────────────────────────── */
+.transition-hover {
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.transition-hover:hover {
+  transform: scale(1.02);
+}
+
+/* ── Fade-in for page content ────────────────────────── */
+.fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+  opacity: 0;
+}
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* ── Blue-Green shimmer animation ────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #1e40af 0%, #3b82f6 40%, #10b981 70%, #22c55e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

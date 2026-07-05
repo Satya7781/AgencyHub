@@ -1,0 +1,61 @@
+@import "../styles/design-tokens.css";
+@import "../styles/fonts.css";
+@import "../styles/portal.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── CSS Variables (mapped to Tailwind) ─────────────────── */
+:root {
+  --background: 248 250 255;   /* Ice-white with blue tint   */
+  --foreground: 10  22  40;    /* Deep navy                  */
+  --card:       255 255 255;   /* Pure white cards           */
+  --muted:      239 246 255;   /* Light blue-white muted     */
+  --border:     196 219 254;   /* Soft blue border           */
+  --accent:     219 234 254;   /* Blue-50 accent             */
+}
+
+.dark {
+  --background: 6   11  22;
+  --foreground: 240 246 255;
+  --card:       10  20  40;
+  --muted:      15  30  58;
+  --border:     30  54  100;
+  --accent:     20  35  70;
+}
+
+* { box-sizing: border-box; }
+
+html { background: rgb(var(--background)); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at top left,    rgba(59, 130, 246, 0.10) 0%, transparent 40%),
+    radial-gradient(ellipse at top right,   rgba(34, 197, 94,  0.07) 0%, transparent 35%),
+    radial-gradient(ellipse at bottom,      rgba(37, 99,  235, 0.05) 0%, transparent 40%),
+    rgb(var(--background));
+  color: rgb(var(--foreground));
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+a { color: inherit; text-decoration: none; }
+
+::selection {
+  background: rgba(59, 130, 246, 0.22);
+  color: rgb(10, 22, 40);
+}
+
+/* ── Scrollbar ───────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(59, 130, 246, 0.45); }
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+}
